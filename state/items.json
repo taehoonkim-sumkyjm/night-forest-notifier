@@ -1,5 +1,19 @@
 [
   {
+    "id": "patch:2026-12-05:Thanksgiving Ends",
+    "kind": "patch",
+    "title": "Thanksgiving Ends",
+    "title_ko": "Thanksgiving Ends",
+    "summary": "The Thanksgiving Event ends this weekend. The week after, our christmas updates begin. Main changes: * No new content, badges, or otherwise.…",
+    "tip": "원문 요약이 되지 않았어요. 링크에서 직접 확인해 주세요.",
+    "translated": false,
+    "date": "2026-12-05",
+    "source": "팬 위키 업데이트 로그",
+    "level": "wiki",
+    "url": "https://99-nights-in-the-forest.fandom.com/wiki/Update_Log",
+    "video": null
+  },
+  {
     "id": "code:6c750130fa",
     "kind": "code",
     "title": "코드 목록에 변경이 있어요",

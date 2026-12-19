@@ -1,5 +1,19 @@
 [
   {
+    "id": "patch:2026-12-22:Christmas Week 2",
+    "kind": "patch",
+    "title": "Christmas Week 2",
+    "title_ko": "Christmas Week 2",
+    "summary": "Reindeer have gotten stuck all around the forest. Use the tools from santa's sack to help them. Get candy canes for helping, and spend those…",
+    "tip": "원문 요약이 되지 않았어요. 링크에서 직접 확인해 주세요.",
+    "translated": false,
+    "date": "2026-12-22",
+    "source": "팬 위키 업데이트 로그 (미확인)",
+    "level": "wiki",
+    "url": "https://99-nights-in-the-forest.fandom.com/wiki/Update_Log",
+    "video": null
+  },
+  {
     "id": "badge:4501113713718826",
     "kind": "badge",
     "title": "Grazing",
